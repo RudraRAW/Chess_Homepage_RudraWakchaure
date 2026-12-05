@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Knightly is a chess-inspired homepage for players who love to learn, practise and compete.">
+    <title>Knightly | Make Your Move</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar container" aria-label="Main navigation">
+            <a class="brand" href="#home" aria-label="Knightly home"><span class="brand-mark">♞</span><span>knightly<span class="brand-dot">.</span></span></a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false">☰</button>
+            <div class="nav-menu" id="navMenu">
+                <a href="#play">Play</a>
+                <a href="#features">Features</a>
+                <a href="#learn">Learn</a>
+                <a href="#community">Community</a>
+                <div class="nav-actions mobile-actions">
+                    <button class="button button-quiet" data-message="The login demo is ready for a future update.">Log in</button>
+                    <button class="button button-primary" data-message="Welcome to Knightly! Account creation is a demo in this assignment.">Sign up</button>
+                </div>
+            </div>
+            <div class="nav-actions desktop-actions">
+                <button class="button button-quiet" data-message="The login demo is ready for a future update.">Log in</button>
+                <button class="button button-primary" data-message="Welcome to Knightly! Account creation is a demo in this assignment.">Sign up</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-glow"></div>
+            <div class="container hero-layout">
+                <div class="hero-copy">
+                    <p class="eyebrow"><span class="eyebrow-line"></span> YOUR NEXT MOVE STARTS HERE</p>
+                    <h1>Think ahead.<br><span>Play boldly.</span></h1>
+                    <p class="hero-description">A place to sharpen your strategy, challenge your friends and fall in love with every move.</p>
+                    <div class="hero-actions">
+                        <button class="button button-primary button-large" id="playNow">Play now <span aria-hidden="true">↗</span></button>
+                        <a class="text-link" href="#features">Explore Knightly <span aria-hidden="true">→</span></a>
+                    </div>
+                    <div class="hero-note"><span class="online-dot"></span> Learn at your pace. Play your way.</div>
+                </div>
+                <div class="hero-art">
+                    <img src="images/chess-hero.svg" alt="Illustration of a chessboard with chess pieces in a warm, modern setting">
+                    <div class="art-caption"><span class="caption-icon">♟</span><span><strong>One move at a time</strong><small>Build your game, your way</small></span></div>
+                </div>
+            </div>
+            <div class="hero-bottom container"><span>01 / PLAY</span><span class="hero-bottom-line"></span><span>STRATEGY • SKILL • COMMUNITY</span></div>
+        </section>
+
+        <section class="board-section container" id="play">
+            <div class="section-intro">
+                <p class="eyebrow">A LITTLE PREVIEW</p>
+                <h2>Every great game<br>begins with a move.</h2>
+                <p>Get comfortable with the board, plan your next move and enjoy the process of getting better.</p>
+                <button class="button button-dark" id="boardMessage">Explore the board <span aria-hidden="true">→</span></button>
+            </div>
+            <div class="board-wrap">
+                <div class="board-topline"><span>KNIGHTLY BOARD</span><span>♔ &nbsp; VS &nbsp; ♚</span></div>
+                <div class="chessboard" aria-label="Decorative chessboard preview">
+                    <span>♜</span><span>♞</span><span>♝</span><span>♛</span><span>♚</span><span>♝</span><span>♞</span><span>♜</span>
+                    <span>♟</span><span>♟</span><span>♟</span><span>♟</span><span>♟</span><span>♟</span><span>♟</span><span>♟</span>
+                    <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+                    <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+                    <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+                    <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+                    <span>♙</span><span>♙</span><span>♙</span><span>♙</span><span>♙</span><span>♙</span><span>♙</span><span>♙</span>
+                    <span>♖</span><span>♘</span><span>♗</span><span>♕</span><span>♔</span><span>♗</span><span>♘</span><span>♖</span>
+                </div>
+                <div class="board-footer"><span>YOUR BOARD. YOUR STRATEGY.</span><span class="board-status"><i></i> READY TO PLAY</span></div>
+            </div>
+        </section>
+
+        <section class="features-section" id="features">
+            <div class="container">
+                <div class="section-heading">
+                    <div><p class="eyebrow">MORE THAN A GAME</p><h2>Find your way to play.</h2></div>
+                    <p>Whether you're learning the basics or chasing your next win, there's always something new to try.</p>
+                </div>
+                <div class="feature-grid">
+                    <article class="feature-card feature-cyan">
+                        <div class="feature-icon">♟</div><span class="feature-number">01</span>
+                        <h3>Play online</h3><p>Take on a friend or meet a new opponent. Every match is a fresh challenge.</p>
+                        <a href="#community" class="card-link">Find a game <span>↗</span></a>
+                    </article>
+                    <article class="feature-card feature-maroon">
+                        <div class="feature-icon">✦</div><span class="feature-number">02</span>
+                        <h3>Daily puzzles</h3><p>Train your eye, spot clever tactics and make your problem-solving sharper.</p>
+                        <a href="#learn" class="card-link">Solve a puzzle <span>↗</span></a>
+                    </article>
+                    <article class="feature-card feature-beige">
+                        <div class="feature-icon">♘</div><span class="feature-number">03</span>
+                        <h3>Learn chess</h3><p>Explore lessons and useful ideas that help you understand the game better.</p>
+                        <a href="#learn" class="card-link">Start learning <span>↗</span></a>
+                    </article>
+                    <article class="feature-card feature-ink">
+                        <div class="feature-icon">♕</div><span class="feature-number">04</span>
+                        <h3>Tournaments</h3><p>Put your skills to the test and enjoy the energy of friendly competition.</p>
+                        <a href="#community" class="card-link">Explore events <span>↗</span></a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="learn-section container" id="learn">
+            <div class="learn-visual">
+                <div class="learn-stamp">STAY<br>CURIOUS</div>
+                <div class="learn-piece">♘</div>
+                <div class="learn-mini-board"><span>♙</span><span></span><span></span><span>♟</span><span></span><span>♘</span><span></span><span></span><span></span></div>
+            </div>
+            <div class="learn-copy">
+                <p class="eyebrow">GROW WITH EVERY GAME</p>
+                <h2>Good players practise.<br><span>Great players stay curious.</span></h2>
+                <p>Chess is a journey of patience, creativity and smart decisions. Take your time, learn from each game and keep moving forward.</p>
+                <a href="#features" class="text-link dark-link">Discover ways to improve <span>→</span></a>
+            </div>
+        </section>
+
+        <section class="cta-section" id="community">
+            <div class="container cta-content">
+                <p class="eyebrow">YOUR MOVE</p>
+                <h2>Ready to make<br>your first move?</h2>
+                <p>Step up to the board. Your next favourite game could start right here.</p>
+                <button class="button button-light button-large" id="joinNow">Join Knightly <span aria-hidden="true">↗</span></button>
+            </div>
+            <div class="cta-watermark" aria-hidden="true">♞</div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>Made by RAW</p>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="js/script.js"></script>
+</body>
+</html>

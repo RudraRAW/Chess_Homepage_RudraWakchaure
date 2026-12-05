@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8bd9d1"/><stop offset="1" stop-color="#3d9f9d"/></linearGradient>
+  <linearGradient id="tile" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff8e9"/><stop offset="1" stop-color="#e9d8bd"/></linearGradient>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="12"/></filter>
+</defs>
+<circle cx="375" cy="250" r="220" fill="url(#bg)" opacity=".22"/>
+<circle cx="570" cy="100" r="48" fill="#e9d7bd" opacity=".5"/>
+<path d="M90 390 Q300 455 620 360" fill="none" stroke="#bce9e1" stroke-width="2" opacity=".7"/>
+<ellipse cx="365" cy="432" rx="250" ry="34" fill="#25121c" opacity=".24" filter="url(#shadow)"/>
+<g transform="translate(145 78) rotate(-8 220 180)">
+  <rect x="0" y="0" width="440" height="350" rx="18" fill="#4c2338"/>
+  <rect x="14" y="14" width="412" height="322" rx="8" fill="#f1e7d5"/>
+  <g transform="translate(20 20)">
+    <rect width="400" height="310" fill="#f1e7d5"/>
+    <g fill="#63c9c5">
+      <path d="M0 0h50v38H0zM100 0h50v38h-50zM200 0h50v38h-50zM300 0h50v38h-50z"/>
+      <path d="M50 38h50v39H50zM150 38h50v39h-50zM250 38h50v39h-50zM350 38h50v39h-50z"/>
+      <path d="M0 77h50v39H0zM100 77h50v39h-50zM200 77h50v39h-50zM300 77h50v39h-50z"/>
+      <path d="M50 116h50v39H50zM150 116h50v39h-50zM250 116h50v39h-50zM350 116h50v39h-50z"/>
+      <path d="M0 155h50v39H0zM100 155h50v39h-50zM200 155h50v39h-50zM300 155h50v39h-50z"/>
+      <path d="M50 194h50v39H50zM150 194h50v39h-50zM250 194h50v39h-50zM350 194h50v39h-50z"/>
+      <path d="M0 233h50v38H0zM100 233h50v38h-50zM200 233h50v38h-50zM300 233h50v38h-50z"/>
+      <path d="M50 271h50v39H50zM150 271h50v39h-50zM250 271h50v39h-50zM350 271h50v39h-50z"/>
+    </g>
+    <g font-family="DejaVu Sans,serif" text-anchor="middle" font-size="37">
+      <g fill="#632d43"><text x="25" y="34">♜</text><text x="75" y="72">♟</text><text x="175" y="72">♟</text><text x="275" y="72">♟</text><text x="375" y="72">♟</text><text x="125" y="151">♞</text><text x="325" y="230">♙</text><text x="225" y="307">♖</text></g>
+      <g fill="#fffaf0" stroke="#632d43" stroke-width="1"><text x="75" y="307">♖</text><text x="125" y="307">♘</text><text x="175" y="307">♗</text><text x="275" y="307">♗</text><text x="325" y="307">♘</text><text x="375" y="307">♖</text></g>
+    </g>
+  </g>
+</g>
+<g transform="translate(485 260)">
+  <ellipse cx="0" cy="130" rx="52" ry="12" fill="#28141e" opacity=".25"/>
+  <path d="M-34 116h68l-8-18h-52z" fill="#e8d9c1" stroke="#632d43" stroke-width="4"/>
+  <path d="M-23 96q-3-20 9-34l-8-24q-3-17 15-22q18 5 15 22l-8 24q12 14 9 34z" fill="#fff7e9" stroke="#632d43" stroke-width="4"/>
+  <path d="M-15 15q-4-24 15-32q19 8 15 32" fill="#fff7e9" stroke="#632d43" stroke-width="4"/>
+  <circle cx="0" cy="-20" r="8" fill="#63c9c5" stroke="#632d43" stroke-width="3"/>
+</g>
+<g transform="translate(85 120)" fill="#f1e7d5" opacity=".9"><circle cx="0" cy="0" r="5"/><circle cx="25" cy="30" r="3"/><circle cx="5" cy="55" r="2"/></g>
+</svg>
