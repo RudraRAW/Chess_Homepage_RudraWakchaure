@@ -45,11 +45,11 @@ Chess_Homepage_RudraWakchaure/
 
 ### Desktop View
 
-![Desktop View](screenshots/Desktop%20view.png)
+![Desktop View](screenshots/desktop.png)
 
 ### Mobile View
 
-![Mobile View](screenshots/Mobile%20view.png)
+![Mobile View](screenshots/mobile.png)
 
 ## How to Run
 
